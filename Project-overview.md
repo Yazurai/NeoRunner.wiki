@@ -4,4 +4,4 @@ The AI will control a cube like player on, being able to move in 1 axis. Meanwhi
 
 ![The AI in red, the boxes in grey](https://media.githubusercontent.com/media/Yazurai/NeoRunner/master/Images/Concept%20image%20-%20description.png)
 * The AI is red and can move along the drawn axis
-* The boxes approach the AI 1 unit/second as indicated by the arrows
+* The game is "turn based". With each turn the AI can move up, stay or move down and all of the grey boxes will move one unit into the direction as drawn
