@@ -12,7 +12,11 @@ While it would have been totally possible to go with a supervised learning route
 * ## The output layer
   * The output layer consists of 3 neurons.
   * It would be possible to have only 1 (or 2) but since there are 3 course of action(move up, stay, move down) I thought keeping the 3/layer that was the previous would be fine.
+
+**The whole NN**
 ![](https://media.githubusercontent.com/media/Yazurai/NeoRunner/master/Images/NN%20structure.png)
+
+***
 
 # The learning technique
 * # Unsupervised learning
